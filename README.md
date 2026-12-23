@@ -49,6 +49,8 @@
 
 **사용 기술** · C++20, GNU Make, Linux (Ubuntu), WSL2
 
+🔗 [Warehouse Optimizer 저장소](https://github.com/kjw817/Warehouse-Optimizer) · [경로 탐색 및 재배치 코드](https://github.com/kjw817/Warehouse-Optimizer/blob/main/planner.hpp)
+
 ### Touch A+ | 사용자 맞춤형 대중교통 안내 웹서비스
 **2026.04 – 2026.06 | 팀 프로젝트**
 
