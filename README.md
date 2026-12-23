@@ -43,19 +43,20 @@
 
 🔗 [웹서비스 바로가기](https://touch-a-plus-ifyv.onrender.com/)
 
-### 서울시 공공체육시설 시각화
-**2026.10 – 진행 중 | 팀 프로젝트**
+### 서울체육맵 | 서울시 공공체육시설 검색·시각화
+**2026학년도 2학기 | 5인 팀 프로젝트 · 완료**
 
-서울시 공공체육시설 데이터를 활용하여 자치구별 시설 현황을 조회하고, 시설 유형에 따라 비교할 수 있는 웹서비스를 개발하는 프로젝트입니다. 사용자가 선택한 시설의 분포와 현황을 쉽게 파악할 수 있도록 하는 것이 목표입니다.
+서울시와 국민체육진흥공단의 공공 API를 활용해 체육시설을 자치구·종목·시설명으로 검색하고 예약 일정을 확인할 수 있는 웹서비스를 개발했습니다. ‘체육시설 현황’에서는 서울 25개 자치구의 시설 분포를 지도와 그래프로 비교할 수 있습니다.
 
 **담당 역할 및 구현 기능**
-- Python 객체지향 프로그래밍 기반 `FacilityAnalyzer` 클래스 설계 및 구현
-- 선택한 시설 유형의 서울시 전체 시설 개수 계산
-- 자치구별 시설 개수 및 최다 보유 자치구 분석
-- 선택 시설을 보유한 자치구 목록 추출
-- `FacilityManager → FacilityAnalyzer → Dashboard` 간 데이터 전달 인터페이스 설계
+- `FacilityAnalyzer`에서 자치구별·시설 유형별 등록 건수와 선택한 시설이 가장 많은 자치구를 집계
+- `get_summary()`에서 한 번 집계한 결과를 통계 카드·지도·그래프가 함께 사용하도록 개선해 중복 계산을 줄임
+- 지도에서 자치구에 마우스를 올리면 등록 건수 상위 5개 시설 유형과 나머지 유형의 비중을 원형 그래프로 보여주는 툴팁 구현
+- 지도 툴팁 테스트를 보강하고 자치구별 막대그래프의 축 레이블과 정렬을 개선
 
-**사용 기술:** Python, 객체지향 프로그래밍(OOP), Git/GitHub
+**사용 기술** · Python, Streamlit, Pillow, Git/GitHub
+
+🔗 [서울체육맵 바로가기](https://seoul-sports-map.streamlit.app/) · [팀 저장소](https://github.com/kw-oop-team-project/oop-team-project) · [통계 분석 코드](https://github.com/kw-oop-team-project/oop-team-project/blob/main/src/facility_analyzer.py)
 
 ## 📚 Currently Learning
 
